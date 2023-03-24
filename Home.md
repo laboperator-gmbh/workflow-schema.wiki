@@ -29,7 +29,7 @@ The association of a file to a JSON schema can be done in the file itself using 
 ##### YAML
 
 ```yml
-# yaml-language-server: $schema=https://raw.githubusercontent.com/labforward/laboperator-workflow-schema/develop/dist/workflow_template_schema.json
+# yaml-language-server: \\$schema=https://raw.githubusercontent.com/labforward/laboperator-workflow-schema/develop/dist/workflow_template_schema.json
 schema_version: '1.0.1'
 info:
   version: '1.0.0'
